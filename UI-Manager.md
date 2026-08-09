@@ -4,6 +4,7 @@ hastag: #managers
 
 UI Manager Actor
 This is a General Blueprint Actor it will perform UI Functions to load different screens into the display container.
+
 <img width="80%" height="50%" alt="UI Manager Actor in Scene" src="https://github.com/user-attachments/assets/40328523-9712-429f-8b42-7168eb1ba927" />
 
 
