@@ -13,3 +13,6 @@ Make object only color rest grey out
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/bfbfbf94-5760-4bd7-ba5a-e58671d76057" />
 
 Youtube Link: https://youtu.be/s4EHZDJR1bU?is=uXVzwG-TMWO9Ar1g
+
+
+Set Custom Depth Stencil Pass in engine 
