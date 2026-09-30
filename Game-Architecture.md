@@ -1,7 +1,9 @@
+Overview of all the Features and Architecture in the game
 
-Game Managers
+# Managers
+1 Game Managers
 
-Game Progress 
+2 Game Progress 
 Color Restoration
 UI Manager
 
